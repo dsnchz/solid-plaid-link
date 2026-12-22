@@ -10,6 +10,7 @@ const TEST_EXCLUDES = [
   "playground",
   "server",
   "src/testUtils.ts",
+  "scripts",
 ];
 const COVERAGE_EXCLUDE = [...TEST_EXCLUDES, "**/*.test.{ts,tsx}"];
 
